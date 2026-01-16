@@ -1,0 +1,22 @@
+{%include 'public_header.html'%}
+<br><br><br><br><br><br>
+<center>
+	<h1> LOGIN </h1>
+	<form method="post">
+		<table class="table" style="width:500px;">
+			<tr>
+				<th>USERNAME</th>
+				<td> <input type=" text" id="username" placeholder="Enter your Username" pattern="[A-Za-z0-9]+"  name="uname" class="form-control" required=""></td>
+			</tr>
+			<tr>
+				<th> PASSWORD</th>
+				<td><input type="password" name="password" placeholder="Enter your Password" class="form-control" required=""   ></td>
+			</tr>
+			<tr>
+				<td  colspan="2" align ="center"><input type ="submit" name="submit" value="LOGIN"class="btn btn-danger"></td>
+			</tr>
+		</table>
+			
+	</form>
+</center>
+{%include 'footer.html'%}

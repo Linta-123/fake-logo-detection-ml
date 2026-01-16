@@ -1,0 +1,25 @@
+{%include 'user_header.html'%}
+<form method="post" >
+    <table align="center">
+    	<tr>
+    		<th>Enter Text</th>
+    		<td><input type="text" name="textfile"></td>
+    	</tr>
+    	<tr>
+    		<td colspan="2" align="center"><input type="submit" name="ss" value="Submit">
+    		</td>
+    	</tr>
+    </table>
+</form>
+{% if data['text'] %}
+<table align="center">
+	<tr>
+
+		<th>Text : {{data['text']}}</th>
+		<th>Output : {{data['out']}}</th>
+	</tr>
+	
+		
+	</table>
+	{% endif %}
+    {%include 'footer.html'%}

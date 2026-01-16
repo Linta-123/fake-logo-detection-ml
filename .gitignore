@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+
+# Dataset folder
+dataset/
+
+# Trained model files
+*.h5
+
+# Zip files
+*.zip
+
+# Environment files
+.env
